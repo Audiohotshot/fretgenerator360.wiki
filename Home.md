@@ -9,7 +9,6 @@
 This Addin for Fusion360 is meant for making fretboards for guitars.
 
 **Manual:**
-This Addin for Fusion360 is meant for making fretboards for guitars.
 The plugin draws a fretboard with fretlines. You can enter the scale of the fretboard; it wil draw the whole board including the frets. It also draws the line for the tremolo-part so you know what (when slanted) the exact direction of the trem is. The plugin also draws a construction centre line. The whole fretboard is drawn on the centre of the x-axis.
 
 **Version:**
